@@ -42,3 +42,5 @@ Module Index v0.2.7，commit 3195908。所有知識模組維持draft、探索性
 
 ### WelBloom企業背景批次
 來源：六個官網頁面，同源自述。新增企業事實、能力匹配、ICP、SOP、經濟性、KAM、契約及反例。驗收向量10項待獨立實測；下一步補內部規格、認證及專案啟動設定。
+
+- 遠端驗證：af2af9cb6c2315e1a2f5b67f44e4420890ea1947 七檔SHA一致；發現既有索引未列launcher，本次補登launcher與驗收檔，Index 0.2.9。全庫Schema與獨立行為測試未完成。

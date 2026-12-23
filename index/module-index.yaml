@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.8
+version: 0.2.9
 status: draft
 language: zh-TW
 repository:
@@ -9,13 +9,29 @@ repository:
   branch: main
 snapshot:
   verified_at: '2026-12-23'
-  indexed_files: 26
+  indexed_files: 28
   knowledge_modules: 16
   source: WelBloom corporate context and launcher integration; other records inherited
-  atomic_commit_verified: false
-  remote_sha_matches: 0
+  atomic_commit_verified: true
+  remote_sha_matches: 7
 registry:
   governance:
+  - id: mastermind-launcher
+    path: engine/launcher.md
+    blob_sha: "a6dbde736aed54c6a81c5437edaba26d047f5f71"
+    category: governance
+    version: "0.2.0"
+    status: draft
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    dependencies:
+    - id: welbloom-corporate
+      relation: default_context
+    retrieval_locators:
+      full:
+        mode: full
+    remote_sha_checked: true
   - id: mastermind-agents
     path: AGENTS.md
     blob_sha: "64a91a891444d2f3cb0971ae85293450a3638b7f"
@@ -3393,6 +3409,16 @@ registry:
     display_name_origin: index_supplement
     remote_sha_checked: true
   validation:
+  - id: welbloom-launcher-tests
+    path: tests/welbloom-launcher.md
+    blob_sha: "dee7cce7acefd9a8cb52b6eb302002ba228fa09e"
+    category: validation
+    status: draft
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    benchmark_status: not_individually_verified
+    remote_sha_checked: true
   - id: benchmark-case
     path: tests/benchmark-case.md
     blob_sha: b00b53c07f32a1726fc7385f2167af7e6ef0f4cf
