@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.0
+version: 0.2.1
 status: draft
 language: zh-TW
 repository:
@@ -11,9 +11,9 @@ snapshot:
   verified_at: '2026-12-23'
   indexed_files: 25
   knowledge_modules: 15
-  source: Batch 8.1 incremental update; 5 changed records checked, others inherited
+  source: Batch 8.1-R Kotler v0.3.0 incremental update; other records inherited
   atomic_commit_verified: false
-  remote_sha_matches: 5
+  remote_sha_matches: 1
 registry:
   governance:
   - id: mastermind-agents
@@ -2945,12 +2945,12 @@ registry:
     name: "菲利普・科特勒"
     name_en: "Philip Kotler"
     type: "master"
-    version: "0.2.0"
+    version: "0.3.0"
     status: "draft"
     language: "zh-TW"
     maturity_target: "L5"
     domains: ["B2B","strategy"]
-    tags: ["philip-kotler"]
+    tags: ["philip-kotler","STP","positioning","B2B","marketing-mix","customer-value","growth"]
     use_cases: ["STP 將異質市場區隔、選擇目標並建立相對定位；行銷組合協調產品、價格、通路、推廣。B2B 須區分採購組織、使用者與決策角色。"]
     triggers: ["market_scope"]
     exclusions: ["無法辨識市場或採購單位；不得以人口分類直接推定企業需求。"]
@@ -2960,10 +2960,10 @@ registry:
     workflow_stages: ["S1","S2","S5"]
     complementary_models: ["business-model-canvas","michael-porter","value-proposition-canvas"]
     conflicting_models: []
-    source_refs: ["SRC-1"]
+    source_refs: ["SRC-1","SRC-2","SRC-3"]
     reviewed_at: null
     path: "knowledge/masters/philip-kotler.md"
-    blob_sha: "550c066e8408f7816b109240cb72de712d8e8454"
+    blob_sha: "9b2b27e3d2a8a6bd9f661f14acd81057a2046516"
     category: "knowledge"
     metadata_origin: "front_matter"
     file_exists: true
