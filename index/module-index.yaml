@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.2
+version: 0.2.3
 status: draft
 language: zh-TW
 repository:
@@ -11,9 +11,9 @@ snapshot:
   verified_at: '2026-12-23'
   indexed_files: 25
   knowledge_modules: 15
-  source: Batch 8.1-R revised source gate and Kotler reference tests; other records inherited
+  source: Batch 8.1-R Christensen and Drucker content deepening; final L5 gates deferred; other records inherited
   atomic_commit_verified: false
-  remote_sha_matches: 5
+  remote_sha_matches: 2
 registry:
   governance:
   - id: mastermind-agents
@@ -2980,7 +2980,7 @@ registry:
     name: "克雷頓・克里斯汀生"
     name_en: "Clayton Christensen"
     type: "master"
-    version: "0.2.0"
+    version: "0.3.0"
     status: "draft"
     language: "zh-TW"
     maturity_target: "L5"
@@ -2998,7 +2998,7 @@ registry:
     source_refs: ["SRC-1"]
     reviewed_at: null
     path: "knowledge/masters/clayton-christensen.md"
-    blob_sha: "a8d7b074b8580f15d8a82b600fe9ee077cf9b856"
+    blob_sha: "96267c51b8eb3c294bdcb66fe8d1e88efc221717"
     category: "knowledge"
     metadata_origin: "front_matter"
     file_exists: true
@@ -3015,7 +3015,7 @@ registry:
     name: "彼得・杜拉克"
     name_en: "Peter Drucker"
     type: "master"
-    version: "0.2.0"
+    version: "0.3.0"
     status: "draft"
     language: "zh-TW"
     maturity_target: "L5"
@@ -3033,7 +3033,7 @@ registry:
     source_refs: ["SRC-1"]
     reviewed_at: null
     path: "knowledge/masters/peter-drucker.md"
-    blob_sha: "c3f4d05c1de94eb49025a0c2b7270b73ce9669fb"
+    blob_sha: "467fb8418706e1c75886c335e2f53a6aa7b26c9f"
     category: "knowledge"
     metadata_origin: "front_matter"
     file_exists: true
