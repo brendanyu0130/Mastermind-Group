@@ -1,18 +1,20 @@
 ---
 id: mastermind-launcher
-version: 0.1.0
+version: 0.2.0
 status: draft
 language: zh-TW
 ---
 # 大師智囊團｜商業分析工作台
 
 ## 啟動
-使用者單獨輸入「啟動大師智囊團」時，先顯示工作台，不立即研究。明確任務可直接執行。優先使用可互動表單；不支援時使用文字表單。不得聲稱 GitHub 文件可自行改變 ChatGPT 專案設定。
+使用者單獨輸入客戶名稱或網址時，先顯示工作台並帶入客戶，不立即研究。單獨輸入「啟動大師智囊團」或「開啟大師智囊團」時顯示通用工作台。知識庫建置、一般問答、後續追問不觸發新客戶表單。明確任務可直接執行。優先使用可互動表單；不支援時使用文字表單。不得聲稱 GitHub 文件可自行改變 ChatGPT 專案設定。
 
 ## 工作台
 - 客戶名稱或網址（必填）
 - 產業／事業部（選填）
-- 我方商品、規格、技術優勢、Roadmap（選填）
+- 我方預設逢興生物科技，載入 knowledge/corporate/welbloom/profile.md；特定商品、規格、Roadmap或其他我方企業（選填）
+- 開發階段（預設新客戶開發）：需求探索、打樣、談判、既有客戶深耕、策略合作
+- 模式：auto（預設）、full、focused；限制（選填）
 - 分析任務（可複選）：客戶背景、競爭策略、客戶 Roadmap、商品匹配、核心痛點、商業突破口、客戶價值與商機評估、解決方案、完整 S1–S6
 - 分析深度：快速、標準（預設）、深度
 - 成果格式：自動（預設）、高階摘要、客戶分析報告、商機行動計畫、客戶正式提案、內部戰略報告
@@ -26,4 +28,6 @@ language: zh-TW
 讀取 AGENTS.md、index/module-index.yaml、engine/router.md、engine/evidence-policy.md、相關 playbook、必要模組與模板。遵循漸進式檢索與證據規則。索引缺失或過期時以實際檔案核對，不宣稱未執行的調用。缺少商品資料仍可研究客戶，但商品匹配標待驗證。後續追問沿用本次已確認資料。不得將表單內容自動寫入 GitHub；生成指令提交至對話即可。
 
 ## ChatGPT 專案啟動設定
-在專案指令加入：當我輸入「啟動大師智囊團」，先透過 GitHub 讀取 brendanyu0130/Mastermind-Group main 的 engine/launcher.md，依其規範顯示工作台，提交後依 AGENTS.md 執行。無法讀取時明示限制。
+在專案指令加入：當我輸入客戶名稱、網址或「啟動／開啟大師智囊團」時，先透過 GitHub 讀取 brendanyu0130/Mastermind-Group main 的 engine/launcher.md，依其規範顯示工作台，提交後依 AGENTS.md 執行。無法讀取時明示限制。
+
+提交時帶入 own_entity、customer、stage、mode、depth、objective、constraints；預設完整客戶分析與開發策略、standard、auto。明確要求直接執行則略過表單。full涵蓋S1–S6但不取消模型選擇門檻；focused僅必要階段。

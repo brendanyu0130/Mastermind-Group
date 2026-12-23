@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.7
+version: 0.2.8
 status: draft
 language: zh-TW
 repository:
@@ -9,18 +9,18 @@ repository:
   branch: main
 snapshot:
   verified_at: '2026-12-23'
-  indexed_files: 25
-  knowledge_modules: 15
-  source: Batch 8.7-R five methodology modules and governance updated; other records inherited
+  indexed_files: 26
+  knowledge_modules: 16
+  source: WelBloom corporate context and launcher integration; other records inherited
   atomic_commit_verified: false
-  remote_sha_matches: 6
+  remote_sha_matches: 0
 registry:
   governance:
   - id: mastermind-agents
     path: AGENTS.md
-    blob_sha: "dcaea24cf2b6eb6959c7303d54faaa3d7b9ea8c5"
+    blob_sha: "64a91a891444d2f3cb0971ae85293450a3638b7f"
     category: governance
-    version: "0.2.0"
+    version: "0.3.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -55,7 +55,7 @@ registry:
     remote_sha_checked: true
   - id: mastermind-router
     path: engine/router.md
-    blob_sha: 77e47b444680573b7e6435393fd4164b949117a3
+    blob_sha: "ced1045381cb016012cd659e81dabc31d5ab7669"
     category: governance
     version: 0.2.0
     status: draft
@@ -162,6 +162,26 @@ registry:
     display_name_origin: index_supplement
     remote_sha_checked: true
   knowledge:
+  - id: welbloom-corporate
+    path: knowledge/corporate/welbloom/profile.md
+    blob_sha: "a61e41a7d49b23e19d5b0c3e07aa3486bb95f3a0"
+    category: knowledge
+    version: "0.1.0"
+    status: draft
+    type: corporate_context
+    name: 逢興企業知識
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: evidence-policy
+      relation: governed_by
+    retrieval_locators:
+      full:
+        mode: full
+    remote_sha_checked: false
   - id: business-model-canvas
     path: knowledge/theories/business-model-canvas.md
     blob_sha: "8533b68ae5c0f31eb48cd1dc233a10c4ecae7ed0"

@@ -1,6 +1,6 @@
 ---
 id: mastermind-router
-version: 0.2.0
+version: 0.3.0
 status: draft
 ---
 # 理論調度與漸進檢索
@@ -34,7 +34,7 @@ status: draft
 無可用模組：回傳 unavailable，明示可做一般分析但非智囊團調用。必要證據不足：conditional 或 blocked。低價值重複模型：跳過。涉及未確認技術可行性或承諾：轉工程/商務審核。
 
 ## 基準情境（待實測）
-只有客戶名稱：S1 可開始，S2–S5 缺資料不得產出確定性匹配或 ROI。已有需求但無決策資訊：S3 可驗證，S4 商機資格保留未知。所有模組尚未建立：不得回報成功調用。
+只有客戶名稱：先由 launcher 預填工作台；提交後 S1 可開始，S2–S5 缺資料不得產出確定性匹配或 ROI。已有需求但無決策資訊：S3 可驗證，S4 商機資格保留未知。所有模組尚未建立：不得回報成功調用。
 
 ## Batch 8.1 擴充候選
 - S1：philip-kotler（市場區隔與定位）、peter-drucker（企業目的與顧客價值）。
@@ -44,3 +44,6 @@ status: draft
 - S5：philip-kotler（定位與行銷組合）、clayton-christensen（需求與採用條件）。
 - S6：peter-drucker（目標、責任與回饋）。
 以上皆為候選，遵循硬性排除、評分與每階段模型數量限制；draft 僅供探索。索引尚未同步時，以實際 metadata 核對版本及契約，記錄 index drift，不假稱整合完成。
+
+## 企業背景依賴
+商業分析預設 own_entity=welbloom，於S1前讀取 welbloom-corporate（knowledge/corporate/welbloom/profile.md），不占模型名額；明示其他我方則覆蓋。將能力ID、證據、差距與驗證責任交接至S2–S6。缺失模組或內部規格時降級，不做確定性承諾。
