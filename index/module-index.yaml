@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.5
+version: 0.2.6
 status: draft
 language: zh-TW
 repository:
@@ -11,9 +11,9 @@ snapshot:
   verified_at: '2026-12-23'
   indexed_files: 25
   knowledge_modules: 15
-  source: Batch 8.2–8.4-R three master modules deepened; final L5 gates deferred; other records inherited
+  source: Batch 8.5–8.6-R four theory modules deepened; four updated records remotely verified; other records inherited
   atomic_commit_verified: false
-  remote_sha_matches: 12
+  remote_sha_matches: 4
 registry:
   governance:
   - id: mastermind-agents
