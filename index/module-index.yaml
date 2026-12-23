@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.1.0
+version: 0.2.0
 status: draft
 language: zh-TW
 repository:
@@ -9,16 +9,16 @@ repository:
   branch: main
 snapshot:
   verified_at: '2026-12-23'
-  indexed_files: 22
-  knowledge_modules: 12
-  source: Batch 5.7-B2 remote range reads
+  indexed_files: 25
+  knowledge_modules: 15
+  source: Batch 8.1 incremental update; 5 changed records checked, others inherited
   atomic_commit_verified: false
-  remote_sha_matches: 22
+  remote_sha_matches: 5
 registry:
   governance:
   - id: mastermind-agents
     path: AGENTS.md
-    blob_sha: ca1c6704b4fcb9be6ca38984a21887956c6d534b
+    blob_sha: 6b1e81511a2cca58ae0d2e1c625e01e42603f94e
     category: governance
     version: 0.1.0
     status: draft
@@ -55,9 +55,9 @@ registry:
     remote_sha_checked: true
   - id: mastermind-router
     path: engine/router.md
-    blob_sha: 0393ea08ba51e80e572caac6bccdab9bf96b6795
+    blob_sha: 77e47b444680573b7e6435393fd4164b949117a3
     category: governance
-    version: 0.1.0
+    version: 0.2.0
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -2941,6 +2941,111 @@ registry:
     language: zh-TW
     remote_sha_checked: true
     metadata_verification: manual_review_not_independent_parse
+  - id: philip-kotler
+    name: "菲利普・科特勒"
+    name_en: "Philip Kotler"
+    type: "master"
+    version: "0.2.0"
+    status: "draft"
+    language: "zh-TW"
+    maturity_target: "L5"
+    domains: ["B2B","strategy"]
+    tags: ["philip-kotler"]
+    use_cases: ["STP 將異質市場區隔、選擇目標並建立相對定位；行銷組合協調產品、價格、通路、推廣。B2B 須區分採購組織、使用者與決策角色。"]
+    triggers: ["market_scope"]
+    exclusions: ["無法辨識市場或採購單位；不得以人口分類直接推定企業需求。"]
+    required_inputs: ["market_scope","buyer_segments","offer_capabilities"]
+    optional_inputs: ["evidence_ledger","constraints"]
+    outputs: ["segment_hypotheses","target_priority","positioning","marketing_mix"]
+    workflow_stages: ["S1","S2","S5"]
+    complementary_models: ["business-model-canvas","michael-porter","value-proposition-canvas"]
+    conflicting_models: []
+    source_refs: ["SRC-1"]
+    reviewed_at: null
+    path: "knowledge/masters/philip-kotler.md"
+    blob_sha: "550c066e8408f7816b109240cb72de712d8e8454"
+    category: "knowledge"
+    metadata_origin: "front_matter"
+    file_exists: true
+    availability: "available"
+    execution_eligibility: "exploratory"
+    access_level: "internal_default"
+    benchmark_status: "not_individually_verified"
+    dependencies: []
+    retrieval_locators: {"metadata":{"start_line":1,"end_line":23},"full":{"mode":"full"}}
+    display_name: "菲利普・科特勒"
+    display_name_origin: "front_matter"
+    remote_sha_checked: true
+  - id: clayton-christensen
+    name: "克雷頓・克里斯汀生"
+    name_en: "Clayton Christensen"
+    type: "master"
+    version: "0.2.0"
+    status: "draft"
+    language: "zh-TW"
+    maturity_target: "L5"
+    domains: ["B2B","strategy"]
+    tags: ["clayton-christensen"]
+    use_cases: ["JTBD 研究特定情境中顧客尋求的進展，含功能、社會與情緒面向。破壞式創新是由低階或新市場立足、逐步向主流市場演進的過程，不等於任何突破性技術。"]
+    triggers: ["buyer_context"]
+    exclusions: ["只有功能清單而無選擇情境時，JTBD 僅可列訪談假設；無演進證據不判定已發生破壞。"]
+    required_inputs: ["buyer_context","current_alternatives","observed_behavior"]
+    optional_inputs: ["evidence_ledger","constraints"]
+    outputs: ["job_hypotheses","switching_barriers","innovation_classification","validation_plan"]
+    workflow_stages: ["S2","S3","S5"]
+    complementary_models: ["technology-roadmapping","spin-selling","value-proposition-canvas"]
+    conflicting_models: []
+    source_refs: ["SRC-1"]
+    reviewed_at: null
+    path: "knowledge/masters/clayton-christensen.md"
+    blob_sha: "a8d7b074b8580f15d8a82b600fe9ee077cf9b856"
+    category: "knowledge"
+    metadata_origin: "front_matter"
+    file_exists: true
+    availability: "available"
+    execution_eligibility: "exploratory"
+    access_level: "internal_default"
+    benchmark_status: "not_individually_verified"
+    dependencies: []
+    retrieval_locators: {"metadata":{"start_line":1,"end_line":23},"full":{"mode":"full"}}
+    display_name: "克雷頓・克里斯汀生"
+    display_name_origin: "front_matter"
+    remote_sha_checked: true
+  - id: peter-drucker
+    name: "彼得・杜拉克"
+    name_en: "Peter Drucker"
+    type: "master"
+    version: "0.2.0"
+    status: "draft"
+    language: "zh-TW"
+    maturity_target: "L5"
+    domains: ["B2B","strategy"]
+    tags: ["peter-drucker"]
+    use_cases: ["企業目的在創造顧客，行銷與創新為核心功能；管理有效性著重貢獻、優先事項、時間與決策。目標管理須連結組織成果與責任，而非只追逐活動量。"]
+    triggers: ["customer_identity"]
+    exclusions: ["企業目的及管理目標未確認時不得冒稱管理層意圖；不得以單一財務指標代替顧客價值。"]
+    required_inputs: ["customer_identity","business_purpose","management_objectives"]
+    optional_inputs: ["evidence_ledger","constraints"]
+    outputs: ["customer_value_hypotheses","effectiveness_priorities","objective_action_plan"]
+    workflow_stages: ["S1","S4","S6"]
+    complementary_models: ["business-model-canvas","key-account-management","barbara-minto"]
+    conflicting_models: []
+    source_refs: ["SRC-1"]
+    reviewed_at: null
+    path: "knowledge/masters/peter-drucker.md"
+    blob_sha: "c3f4d05c1de94eb49025a0c2b7270b73ce9669fb"
+    category: "knowledge"
+    metadata_origin: "front_matter"
+    file_exists: true
+    availability: "available"
+    execution_eligibility: "exploratory"
+    access_level: "internal_default"
+    benchmark_status: "not_individually_verified"
+    dependencies: []
+    retrieval_locators: {"metadata":{"start_line":1,"end_line":23},"full":{"mode":"full"}}
+    display_name: "彼得・杜拉克"
+    display_name_origin: "front_matter"
+    remote_sha_checked: true
   playbooks:
   - id: customer-analysis
     path: playbooks/customer-analysis.md
@@ -3401,6 +3506,21 @@ routing_projection:
   triggers: *id046
   exclusions: *id047
   required_inputs: *id048
+- id: philip-kotler
+  workflow_stages: ["S1","S2","S5"]
+  triggers: ["market_scope"]
+  exclusions: ["無法辨識市場或採購單位；不得以人口分類直接推定企業需求。"]
+  required_inputs: ["market_scope","buyer_segments","offer_capabilities"]
+- id: clayton-christensen
+  workflow_stages: ["S2","S3","S5"]
+  triggers: ["buyer_context"]
+  exclusions: ["只有功能清單而無選擇情境時，JTBD 僅可列訪談假設；無演進證據不判定已發生破壞。"]
+  required_inputs: ["buyer_context","current_alternatives","observed_behavior"]
+- id: peter-drucker
+  workflow_stages: ["S1","S4","S6"]
+  triggers: ["customer_identity"]
+  exclusions: ["企業目的及管理目標未確認時不得冒稱管理層意圖；不得以單一財務指標代替顧客價值。"]
+  required_inputs: ["customer_identity","business_purpose","management_objectives"]
 routing_policy:
   score_ranges:
   - 3
