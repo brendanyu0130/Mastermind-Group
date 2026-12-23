@@ -1,0 +1,3480 @@
+schema_version: 1.0.0
+id: module-index
+version: 0.1.0
+status: draft
+language: zh-TW
+repository:
+  owner: brendanyu0130
+  name: Mastermind-Group
+  branch: main
+snapshot:
+  verified_at: '2026-12-23'
+  indexed_files: 22
+  knowledge_modules: 12
+  source: Batch 5.7-B2 remote range reads
+  atomic_commit_verified: false
+  remote_sha_matches: 22
+registry:
+  governance:
+  - id: mastermind-agents
+    path: AGENTS.md
+    blob_sha: ca1c6704b4fcb9be6ca38984a21887956c6d534b
+    category: governance
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies: []
+    name: null
+    name_en: null
+    type: null
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs: null
+    optional_inputs: null
+    outputs: null
+    workflow_stages: null
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: null
+    source_refs: null
+    retrieval_locators:
+      full:
+        mode: full
+    language: zh-TW
+    display_name: mastermind-agents
+    display_name_origin: index_supplement
+    remote_sha_checked: true
+  - id: mastermind-router
+    path: engine/router.md
+    blob_sha: 0393ea08ba51e80e572caac6bccdab9bf96b6795
+    category: governance
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies: []
+    name: null
+    name_en: null
+    type: null
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs: null
+    optional_inputs: null
+    outputs: null
+    workflow_stages: null
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: null
+    source_refs: null
+    retrieval_locators:
+      full:
+        mode: full
+    display_name: mastermind-router
+    display_name_origin: index_supplement
+    remote_sha_checked: true
+  - id: evidence-policy
+    path: engine/evidence-policy.md
+    blob_sha: 4493e5c932ea202680f44eefdceef23006009758
+    category: governance
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies: []
+    name: null
+    name_en: null
+    type: null
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs: null
+    optional_inputs: null
+    outputs: null
+    workflow_stages: null
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: null
+    source_refs: null
+    retrieval_locators:
+      full:
+        mode: full
+    display_name: evidence-policy
+    display_name_origin: index_supplement
+    remote_sha_checked: true
+  - id: knowledge-template
+    path: templates/knowledge-template.md
+    blob_sha: 1140a984b1a8e0d404ff33d604887ed3bdd29a47
+    category: governance
+    version: null
+    status: null
+    metadata_origin: index_supplement
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies: []
+    name: null
+    name_en: null
+    type: null
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs: null
+    optional_inputs: null
+    outputs: null
+    workflow_stages: null
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: null
+    source_refs: null
+    retrieval_locators:
+      full:
+        mode: full
+    display_name: knowledge-template
+    display_name_origin: index_supplement
+    remote_sha_checked: true
+  knowledge:
+  - id: business-model-canvas
+    path: knowledge/theories/business-model-canvas.md
+    blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 商業模式九宮格
+    name_en: Business Model Canvas
+    type: theory
+    domains:
+    - 商業策略
+    - 客戶研究
+    - B2B顧問式銷售
+    tags:
+    - BMC
+    - 商業模式
+    - 獲利邏輯
+    - 客戶背景
+    - 價值創造
+    - 供應鏈
+    - 商機假設
+    use_cases:
+    - 新客戶研究
+    - Account Planning
+    - 客戶營收成本分析
+    - 產品切入點
+    - 拜訪準備
+    triggers: &id002
+    - 需要理解客戶如何賺錢
+    - 需要辨識客戶營運依賴
+    - 客戶商業模式發生變化
+    exclusions: &id003
+    - 單獨預測採購機率
+    - 單獨證明技術可行性
+    - 無法識別分析對象
+    required_inputs: &id004
+    - entity_scope
+    - analysis_goal
+    - as_of
+    optional_inputs:
+    - financials
+    - product_portfolio
+    - interviews
+    - supplier_data
+    - own_product_specs
+    outputs:
+    - canvas
+    - business_logic
+    - dependencies
+    - opportunity_hypotheses
+    - discovery_questions
+    - evidence_ledger
+    - stage_handoff
+    workflow_stages: &id001
+    - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    complementary_models:
+    - id: michael-porter
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 34
+        heading: '## 1. 執行摘要'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 38
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 59
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 60
+        heading: '## 4. 輸入契約'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 72
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 73
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 86
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 87
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 104
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 105
+        heading: '## 7. 輸出契約'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 124
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 125
+        heading: '## 8. 協作與衝突'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 135
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 136
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 144
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 145
+        heading: '## 10. 案例與反例'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 152
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 153
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 155
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 156
+        heading: '## 12. 來源與版本'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: 165
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 166
+        heading: '## 13. L5 驗收'
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 39
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: 20c4302a1b217babd677b882d2dddfc9905d89f9
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: michael-porter
+    path: knowledge/masters/michael-porter.md
+    blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 麥可波特
+    name_en: Michael E. Porter
+    type: master
+    domains:
+    - 競爭策略
+    - 產業經濟
+    - 價值鏈
+    - B2B顧問式銷售
+    tags:
+    - five-forces
+    - value-chain
+    - generic-strategies
+    - positioning
+    - trade-offs
+    - strategic-fit
+    - supplier-entry
+    - competitive-advantage
+    use_cases:
+    - 產業分析
+    - 客戶競爭定位
+    - 供應鏈切入
+    - 產品Roadmap
+    - 競爭替代
+    - 價值提案
+    triggers: &id006
+    - 需要解釋產業獲利壓力
+    - 需要定位客戶競爭優勢
+    - 需要找出策略相容的供應機會
+    exclusions: &id007
+    - 單獨預測成交
+    - 未定義產業邊界
+    - 單獨證明技術可行性
+    required_inputs: &id008
+    - entity_scope
+    - industry_scope
+    - analysis_goal
+    - as_of
+    optional_inputs:
+    - bmc_handoff
+    - competitor_data
+    - financials
+    - activity_data
+    - procurement_data
+    - own_product_specs
+    outputs:
+    - industry_structure
+    - force_assessments
+    - value_chain
+    - positioning
+    - activity_fit
+    - opportunity_hypotheses
+    - discovery_questions
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id005
+    - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    - R7
+    - R8
+    - R9
+    - R10
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 35
+        heading: '## 1. 執行摘要'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 39
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 45
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 91
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 92
+        heading: '## 4. 輸入契約'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 106
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 107
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 121
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 122
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 135
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 136
+        heading: '## 7. 輸出契約'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 154
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 155
+        heading: '## 8. 協作與衝突'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 166
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 167
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 176
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 177
+        heading: '## 10. 案例與反例'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 184
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 185
+        heading: '## 11. Agent 調用指令'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 187
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 188
+        heading: '## 12. 來源與版本'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: 201
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 202
+        heading: '## 13. L5 驗收'
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 40
+        end_line: 44
+        verification: remote_heading_observed
+        blob_sha: a1ba6ec2e5bb07d8c8cddfeff6e3a721266a950f
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: technology-roadmapping
+    path: knowledge/theories/technology-roadmapping.md
+    blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 技術與產品路線圖
+    name_en: Technology Roadmapping
+    type: theory
+    domains:
+    - 技術策略
+    - 產品規劃
+    - B2B顧問式銷售
+    tags:
+    - TRM
+    - T-Plan
+    - dual-roadmap
+    - design-in
+    - technology-gap
+    - qualification
+    - lifecycle
+    - opportunity-window
+    use_cases:
+    - 客戶產品演進
+    - 商品匹配
+    - 提前布局
+    - 第二來源
+    - 共同開發
+    - EOL替代
+    triggers: &id010
+    - 客戶需求或技術世代改變
+    - 需要比較雙方產品時程
+    - 需要辨識導入窗口
+    exclusions: &id011
+    - 單獨預測訂單
+    - 無法識別客戶或產品範圍
+    - 以傳聞承諾產品時程
+    required_inputs: &id012
+    - entity_scope
+    - analysis_goal
+    - as_of
+    - s1_handoff
+    - own_product_specs
+    optional_inputs:
+    - customer_roadmap
+    - market_signals
+    - requirements
+    - lifecycle_data
+    - milestone_data
+    - qualification_plan
+    - capacity_data
+    outputs:
+    - customer_roadmap
+    - supplier_roadmap
+    - traceability_matrix
+    - gap_register
+    - milestone_network
+    - opportunity_windows
+    - discovery_questions
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id009
+    - S2
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 34
+        heading: '## 1. 執行摘要'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 38
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 77
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 78
+        heading: '## 4. 輸入契約'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 94
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 95
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 107
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 108
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 118
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 119
+        heading: '## 7. 輸出契約'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 136
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 137
+        heading: '## 8. 協作與衝突'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 147
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 148
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 157
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 158
+        heading: '## 10. 案例與反例'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 164
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 165
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 167
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 168
+        heading: '## 12. 來源與版本'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: 175
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 176
+        heading: '## 13. L5 驗收'
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 39
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: 4bbad139705e727887ef8384f89822cb3a8d6399
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: theory-of-constraints
+    path: knowledge/masters/eliyahu-goldratt.md
+    blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 高德拉特限制理論
+    name_en: Eliyahu M. Goldratt — Theory of Constraints
+    type: master
+    domains:
+    - 營運管理
+    - 系統思考
+    - B2B顧問式銷售
+    tags:
+    - TOC
+    - bottleneck
+    - throughput-accounting
+    - DBR
+    - thinking-processes
+    - pain-priority
+    - opportunity-discovery
+    use_cases:
+    - 核心瓶頸診斷
+    - 產能改善
+    - 交期改善
+    - 商業影響
+    - 高價值突破口
+    triggers: &id014
+    - 系統目標未達
+    - 局部改善無效
+    - 多項痛點競爭資源
+    - 技術差距需要排序
+    exclusions: &id015
+    - 未定義系統目標
+    - 以局部利用率推定整體效益
+    - 無證據承諾收益
+    required_inputs: &id016
+    - entity_scope
+    - goal
+    - as_of
+    - s1_handoff
+    - s2_handoff
+    - pain_signals
+    optional_inputs:
+    - process_map
+    - demand
+    - effective_capacity
+    - throughput_data
+    - cost_data
+    - inventory
+    - policy_rules
+    - interviews
+    outputs:
+    - constraint_register
+    - causal_map
+    - focusing_plan
+    - throughput_scenarios
+    - opportunity_cards
+    - discovery_questions
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id013
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - G1
+    - G2
+    - G3
+    - G4
+    - G5
+    - G6
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 34
+        heading: '## 1. 執行摘要'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 38
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 80
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 81
+        heading: '## 4. 輸入契約'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 98
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 99
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 113
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 114
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 125
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 126
+        heading: '## 7. 輸出契約'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 147
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 148
+        heading: '## 8. 協作與衝突'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 159
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 160
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 169
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 170
+        heading: '## 10. 案例與反例'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 177
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 178
+        heading: '## 11. Agent 調用指令'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 180
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 181
+        heading: '## 12. 來源與版本'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: 190
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 191
+        heading: '## 13. L5 驗收'
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 39
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: a6453ac149d91d9c5afec9fb7e636a5d92d7d899
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: spin-selling
+    path: knowledge/methodologies/spin-selling.md
+    blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: SPIN 顧問式銷售
+    name_en: Neil Rackham — SPIN Selling
+    type: methodology
+    domains:
+    - B2B銷售
+    - 需求診斷
+    - 客戶訪談
+    tags:
+    - SPIN
+    - discovery
+    - implied-needs
+    - explicit-needs
+    - need-payoff
+    - TOC
+    - design-in
+    - advance
+    use_cases:
+    - 客戶訪談
+    - 瓶頸驗證
+    - 商業影響量化
+    - 技術需求
+    - 提案前診斷
+    triggers: &id018
+    - 痛點假設待驗證
+    - 複雜採購
+    - 新產品導入
+    - 客戶需求不明
+    exclusions: &id019
+    - 無訪談授權
+    - 操控客戶
+    - 已拒絕繼續接觸
+    required_inputs: &id020
+    - entity_scope
+    - objective
+    - as_of
+    - interview_role
+    - known_claims
+    optional_inputs:
+    - s1_handoff
+    - s2_handoff
+    - toc_handoff
+    - product_capabilities
+    - interview_notes
+    - baseline_metrics
+    outputs:
+    - interview_plan
+    - question_bank
+    - need_register
+    - impact_scenarios
+    - validation_actions
+    - commitment
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id017
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-based-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 36
+        heading: '## 1. 執行摘要'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 39
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 44
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 63
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 64
+        heading: '## 4. 輸入契約'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 79
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 80
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 98
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 99
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 130
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 131
+        heading: '## 7. 輸出契約'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 153
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 154
+        heading: '## 8. 協作與衝突'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 165
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 166
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 175
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 176
+        heading: '## 10. 案例與反例'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 184
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 185
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 187
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 188
+        heading: '## 12. 來源與版本'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: 194
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 195
+        heading: '## 13. L5 驗收'
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 40
+        end_line: 43
+        verification: remote_heading_observed
+        blob_sha: 5f53aed28f7ca2952e392e59002810386286733a
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: meddpicc
+    path: knowledge/methodologies/meddpicc.md
+    blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: MEDDPICC 商機資格審查
+    name_en: MEDDPICC
+    type: methodology
+    domains:
+    - B2B銷售
+    - 商機管理
+    - 決策分析
+    tags:
+    - qualification
+    - design-in
+    - economic-buyer
+    - champion
+    - forecast
+    - go-no-go
+    - resource-allocation
+    use_cases:
+    - 商機資格
+    - 決策鏈
+    - 技術導入
+    - 商機風險
+    - 資源排序
+    triggers: &id022
+    - 已辨識商機
+    - 客戶需求待驗證
+    - 技術評估
+    - 報價或投資審查
+    exclusions: &id023
+    - 無合法接觸權限
+    - 客戶拒絕接觸
+    - 違法或不可接受風險
+    required_inputs: &id024
+    - entity_scope
+    - opportunity_id
+    - objective
+    - as_of
+    - known_claims
+    optional_inputs:
+    - s1_handoff
+    - s2_handoff
+    - toc_handoff
+    - spin_handoff
+    - cost_data
+    - crm_history
+    - resource_capacity
+    outputs:
+    - qualification_register
+    - stakeholder_map
+    - gate_register
+    - risk_register
+    - mutual_action_plan
+    - resource_decision
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id021
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-based-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: barbara-minto
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 37
+        heading: '## 1. 執行摘要'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 40
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 45
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 65
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 66
+        heading: '## 4. 輸入契約'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 83
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 84
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 122
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 123
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 140
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 141
+        heading: '## 7. 輸出契約'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 165
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 166
+        heading: '## 8. 協作與衝突'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 178
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 179
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 190
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 191
+        heading: '## 10. 案例與反例'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 199
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 200
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 202
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 203
+        heading: '## 12. 來源與版本'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: 210
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 211
+        heading: '## 13. L5 驗收'
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 41
+        end_line: 44
+        verification: remote_heading_observed
+        blob_sha: 38a633e3b30c6335138c5a4af8b8eb5fb58f82cf
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: key-account-management
+    path: knowledge/methodologies/key-account-management.md
+    blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 關鍵客戶管理
+    name_en: Key Account Management
+    type: methodology
+    domains:
+    - B2B銷售
+    - 客戶戰略
+    - 資源配置
+    tags:
+    - KAM
+    - account-scoring
+    - share-of-wallet
+    - portfolio
+    - roadmap
+    - account-development
+    use_cases:
+    - 客戶分級
+    - 客戶價值評估
+    - 年度客戶計畫
+    - 商品開發
+    - FAE資源配置
+    triggers: &id026
+    - 新客戶篩選
+    - 年度規劃
+    - 客戶組合審查
+    - 新平台導入
+    - 毛利惡化
+    exclusions: &id027
+    - 無合法接觸權限
+    - 不可接受合規風險
+    - 無法辨識客戶範圍
+    required_inputs: &id028
+    - entity_scope
+    - account_id
+    - objective
+    - as_of
+    - planning_horizon
+    - known_claims
+    optional_inputs:
+    - s1_handoff
+    - s2_handoff
+    - toc_handoff
+    - spin_handoff
+    - meddpicc_handoff
+    - financials
+    - wallet_data
+    - resource_capacity
+    outputs:
+    - account_economics
+    - wallet_map
+    - roadmap_fit
+    - account_score
+    - portfolio_position
+    - account_development_plan
+    - resource_plan
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id025
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-based-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: barbara-minto
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 37
+        heading: '## 1. 執行摘要'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 40
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 45
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 58
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 59
+        heading: '## 4. 輸入契約'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 74
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 75
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 115
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 116
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 139
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 140
+        heading: '## 7. 輸出契約'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 164
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 165
+        heading: '## 8. 協作與衝突'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 177
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 178
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 180
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 181
+        heading: '## 10. 案例與反例'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 186
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 187
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 189
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 190
+        heading: '## 12. 來源與版本'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: 199
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 200
+        heading: '## 13. L5 驗收'
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 41
+        end_line: 44
+        verification: remote_heading_observed
+        blob_sha: 4a9d57c2642d9d81819a8e619cb0a64f5583fbee
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: value-proposition-canvas
+    path: knowledge/theories/value-proposition-canvas.md
+    blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 價值主張畫布
+    name_en: Value Proposition Canvas
+    type: theory
+    domains:
+    - B2B
+    - solution-design
+    - customer-discovery
+    tags:
+    - VPC
+    - jobs
+    - pains
+    - gains
+    - fit
+    - PoC
+    - design-in
+    use_cases:
+    - 多角色需求
+    - 商品契合
+    - 方案設計
+    - 價值驗證
+    - 技術提案
+    triggers: &id030
+    - 已辨識需求
+    - 新平台選型
+    - 方案比較
+    - PoC規劃
+    exclusions: &id031
+    - 未授權接觸
+    - 不可接受安全或合規風險
+    required_inputs: &id032
+    - entity_scope
+    - objective
+    - as_of
+    - role_scope
+    - known_claims
+    optional_inputs:
+    - s1_handoff
+    - s2_handoff
+    - s3_handoff
+    - s4_handoff
+    - own_product_specs
+    - baseline
+    - test_resources
+    outputs:
+    - customer_profiles
+    - value_maps
+    - solution_mapping_matrix
+    - solution_options
+    - fit_register
+    - poc_plan
+    - value_handoff
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id029
+    - S3
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-based-selling
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: barbara-minto
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    - R7
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 37
+        heading: '## 1. 執行摘要'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 39
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 56
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 57
+        heading: '## 4. 輸入契約'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 70
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 71
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 94
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 95
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 112
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 113
+        heading: '## 7. 輸出契約'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 137
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 138
+        heading: '## 8. 協作與衝突'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 151
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 152
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 154
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 155
+        heading: '## 10. 案例與反例'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 158
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 159
+        heading: '## 11. Agent 調用指令'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 161
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 162
+        heading: '## 12. 來源與版本'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: 171
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 172
+        heading: '## 13. L5 驗收'
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 40
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: ddd35e8ad5fe338020656fde669f4d40dda77440
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: value-based-selling
+    path: knowledge/methodologies/value-based-selling.md
+    blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 價值導向銷售
+    name_en: Value-Based Selling
+    type: methodology
+    domains:
+    - B2B
+    - solution-consulting
+    - pricing
+    - business-case
+    tags:
+    - VBS
+    - EVC
+    - FAB
+    - value-in-use
+    - value-pricing
+    - differentiation
+    - negotiation
+    use_cases:
+    - 商品價值轉換
+    - 價格異議
+    - 競品比較
+    - 多角色商業論證
+    - 價格溢價
+    triggers: &id034
+    - 已辨識需求
+    - 候選方案
+    - 價格比較
+    - 投資審查
+    exclusions: &id035
+    - 非法交易
+    - 未授權資料
+    - 不可補救必要規格失敗
+    required_inputs: &id036
+    - entity_scope
+    - objective
+    - as_of
+    - candidate_id
+    - known_claims
+    optional_inputs:
+    - s1_handoff
+    - s2_handoff
+    - s3_handoff
+    - s4_handoff
+    - value_handoff
+    - alternative
+    - baseline
+    - pricing
+    - seller_costs
+    outputs:
+    - value_driver_tree
+    - value_hypotheses
+    - benefit_ledger
+    - evc_scenarios
+    - pricing_corridor
+    - role_business_cases
+    - objection_register
+    - realization_plan
+    - financial_handoff
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id033
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: barbara-minto
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 37
+        heading: '## 1. 執行摘要'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 39
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 54
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 55
+        heading: '## 4. 輸入契約'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 69
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 70
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 92
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 93
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 107
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 108
+        heading: '## 7. 輸出契約'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 133
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 134
+        heading: '## 8. 協作與衝突'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 148
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 149
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 151
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 152
+        heading: '## 10. 案例與反例'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 155
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 156
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 158
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 159
+        heading: '## 12. 來源與版本'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: 166
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 167
+        heading: '## 13. L5 驗收'
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 40
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: 49b4fe720703fe6c643a03d56485ced765b045f0
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: roi-tco
+    path: knowledge/theories/roi-tco.md
+    blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 投資報酬率與總持有成本
+    name_en: ROI / Total Cost of Ownership
+    type: theory
+    domains:
+    - B2B
+    - corporate-finance
+    - solution-consulting
+    - procurement
+    tags:
+    - ROI
+    - TCO
+    - NPV
+    - IRR
+    - payback
+    - CAPEX
+    - OPEX
+    - LCC
+    - cashflow
+    - sensitivity
+    use_cases:
+    - 商品導入
+    - 投資審查
+    - 競品比較
+    - 維持現狀
+    - CFO商業論證
+    triggers: &id038
+    - 候選方案
+    - 客戶效益
+    - 成本比較
+    - 資本預算
+    exclusions: &id039
+    - 未授權資料
+    - 不可補救必要條件失敗
+    - 無法界定比較範圍
+    required_inputs: &id040
+    - entity_scope
+    - objective
+    - as_of
+    - candidate_id
+    - alternative_id
+    - horizon
+    - currency
+    optional_inputs:
+    - financial_handoff
+    - value_handoff
+    - throughput_scenarios
+    - benefit_ledger
+    - cost_data
+    - discount_rate
+    - tax_basis
+    - fx_basis
+    - roadmap
+    - resource_decision
+    outputs:
+    - comparison_basis
+    - cost_ledger
+    - benefit_reconciliation
+    - cashflow_schedule
+    - financial_metrics
+    - scenario_register
+    - sensitivity_register
+    - inaction_analysis
+    - cfo_business_case
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id037
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-based-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: barbara-minto
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 37
+        heading: '## 1. 執行摘要'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 39
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 52
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 53
+        heading: '## 4. 輸入契約'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 68
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 69
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 98
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 99
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 109
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 110
+        heading: '## 7. 輸出契約'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 135
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 136
+        heading: '## 8. 協作與衝突'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 150
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 151
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 153
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 154
+        heading: '## 10. 案例與反例'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 159
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 160
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 162
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 163
+        heading: '## 12. 來源與版本'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: 170
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 171
+        heading: '## 13. L5 驗收'
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 40
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: 4cc6e1273c4c3316240df4ce887496c603ed18ee
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: challenger-sale
+    path: knowledge/methodologies/challenger-sale.md
+    blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 挑戰式銷售
+    name_en: The Challenger Sale
+    type: methodology
+    domains:
+    - B2B
+    - solution-consulting
+    - insight-selling
+    tags:
+    - commercial-teaching
+    - teach
+    - tailor
+    - take-control
+    - reframing
+    - constructive-tension
+    use_cases:
+    - 商業洞察
+    - 未察覺需求
+    - 突破口
+    - 多角色溝通
+    - 高階提案
+    triggers: &id042
+    - 客戶現狀假設
+    - 策略變化
+    - 可驗證價值差異
+    - 決策停滯
+    exclusions: &id043
+    - 拒絕接觸
+    - 未授權資料
+    - 操縱或虛構證據
+    - 不可補救必要條件失敗
+    required_inputs: &id044
+    - entity_scope
+    - objective
+    - as_of
+    - audience
+    - known_claims
+    optional_inputs:
+    - s1_handoff
+    - s2_handoff
+    - constraint_register
+    - need_register
+    - qualification_register
+    - account_value_ref
+    - solution_options
+    - financial_handoff
+    - cfo_business_case
+    outputs:
+    - insight_register
+    - reframe_cards
+    - breakthrough_cards
+    - role_message_matrix
+    - insight_storyline
+    - objection_register
+    - mutual_action_plan
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id041
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-based-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: barbara-minto
+      declared_status: planned
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    - R3
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 37
+        heading: '## 1. 執行摘要'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 39
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 70
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 71
+        heading: '## 4. 輸入契約'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 83
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 84
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 104
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 105
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 119
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 120
+        heading: '## 7. 輸出契約'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 143
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 144
+        heading: '## 8. 協作與衝突'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 159
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 160
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 162
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 163
+        heading: '## 10. 案例與反例'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 167
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 168
+        heading: '## 11. Agent 調用指令'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 170
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 171
+        heading: '## 12. 來源與版本'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: 176
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 177
+        heading: '## 13. L5 驗收'
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 40
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: 62168ee6eab9c185e3ebbb8fa539ace83733e8b4
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  - id: barbara-minto
+    path: knowledge/masters/barbara-minto.md
+    blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+    category: knowledge
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 金字塔原理
+    name_en: The Pyramid Principle
+    type: master
+    domains:
+    - structured-thinking
+    - communication
+    - B2B
+    - solution-consulting
+    tags:
+    - answer-first
+    - MECE
+    - SCQA
+    - deduction
+    - induction
+    - executive-summary
+    use_cases:
+    - 高階摘要
+    - 客戶分析
+    - 商業洞察
+    - 財務論證
+    - 方案提案
+    - 決策建議
+    triggers: &id046
+    - 多來源分析整合
+    - 高階決策
+    - 提案
+    - 論證重構
+    exclusions: &id047
+    - 未授權披露
+    - 捏造證據
+    - 以結構掩蓋重大反證
+    required_inputs: &id048
+    - entity_scope
+    - objective
+    - as_of
+    - audience
+    - decision_question
+    - known_claims
+    optional_inputs:
+    - stage_handoffs
+    - insight_storyline
+    - cfo_business_case
+    - solution_options
+    - approval_refs
+    - delivery_constraints
+    outputs:
+    - decision_request
+    - argument_tree
+    - scqa_intro
+    - executive_summary
+    - customer_report_outline
+    - solution_proposal_outline
+    - decision_matrix
+    - claim_traceability
+    - review_register
+    - action_plan
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages: &id045
+    - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models:
+    - id: business-model-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: michael-porter
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: technology-roadmapping
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: theory-of-constraints
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: spin-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: meddpicc
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: key-account-management
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-proposition-canvas
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: value-based-selling
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: roi-tco
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    - id: challenger-sale
+      declared_status: draft
+      resolved_availability: available
+      resolved_maturity: draft
+    conflicting_models: []
+    reviewed_at: null
+    maturity_target: L5
+    source_refs:
+    - R1
+    - R2
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        mode: extract_front_matter_only
+        verification: remote_range_observed
+      full:
+        mode: full
+      summary:
+        section_number: 1
+        verification: remote_heading_observed
+        start_line: 37
+        heading: '## 1. 執行摘要'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 39
+      mechanism:
+        section_number: 3
+        verification: remote_heading_observed
+        start_line: 43
+        heading: '## 3. 思維模型與因果機制'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 55
+      input_contract:
+        section_number: 4
+        verification: remote_heading_observed
+        start_line: 56
+        heading: '## 4. 輸入契約'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 69
+      decision_rules:
+        section_number: 5
+        verification: remote_heading_observed
+        start_line: 70
+        heading: '## 5. 分析 SOP 與決策規則'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 89
+      b2b_application:
+        section_number: 6
+        verification: remote_heading_observed
+        start_line: 90
+        heading: '## 6. B2B 顧問式銷售應用'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 110
+      output_contract:
+        section_number: 7
+        verification: remote_heading_observed
+        start_line: 111
+        heading: '## 7. 輸出契約'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 136
+      collaboration:
+        section_number: 8
+        verification: remote_heading_observed
+        start_line: 137
+        heading: '## 8. 協作與衝突'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 152
+      limitations:
+        section_number: 9
+        verification: remote_heading_observed
+        start_line: 153
+        heading: '## 9. 限制、紅旗與失效模式'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 155
+      cases:
+        section_number: 10
+        verification: remote_heading_observed
+        start_line: 156
+        heading: '## 10. 案例與反例'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 161
+      agent_instruction:
+        section_number: 11
+        verification: remote_heading_observed
+        start_line: 162
+        heading: '## 11. Agent 調用指令'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 164
+      sources:
+        section_number: 12
+        verification: remote_heading_observed
+        start_line: 165
+        heading: '## 12. 來源與版本'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: 169
+      acceptance:
+        section_number: 13
+        verification: remote_heading_observed
+        start_line: 170
+        heading: '## 13. L5 驗收'
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+        end_line: null
+      original_thought:
+        section_number: 2
+        heading: '## 2. 原始思想與源流'
+        start_line: 40
+        end_line: 42
+        verification: remote_heading_observed
+        blob_sha: d370f9d08abdacde93bfb3f1c1ea207375154094
+    language: zh-TW
+    remote_sha_checked: true
+    metadata_verification: manual_review_not_independent_parse
+  playbooks:
+  - id: customer-analysis
+    path: playbooks/customer-analysis.md
+    blob_sha: 3fa3459bda5bf3c38b9b1aa5521e04f63f55a35a
+    category: playbooks
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 客戶分析標準作業手冊
+    name_en: Customer Analysis Playbook
+    type: playbook
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs:
+    - customer_name
+    - objective
+    - as_of
+    - audience
+    optional_inputs: null
+    outputs:
+    - analysis_manifest
+    - routing_log
+    - stage_handoffs
+    - claim_ledger
+    - evidence_ledger
+    - breakthrough_register
+    - customer_report
+    - internal_action_plan
+    workflow_stages:
+    - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: L5
+    source_refs: null
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        verified_scope: prior_range
+      full:
+        mode: full
+    language: zh-TW
+    remote_sha_checked: true
+  - id: opportunity-discovery
+    path: playbooks/opportunity-discovery.md
+    blob_sha: e129f9cf1c2ae7b57518e6825cb043febae0d935
+    category: playbooks
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 商機挖掘與商業突破口作業手冊
+    name_en: null
+    type: playbook
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs:
+    - entity_scope
+    - objective
+    - as_of
+    - known_claims
+    optional_inputs:
+    - stage_handoffs
+    - own_product_specs
+    - account_id
+    - resource_capacity
+    - audience
+    outputs:
+    - signal_register
+    - opportunity_mapping_matrix
+    - breakthrough_register
+    - priority_register
+    - resource_decision
+    - validation_plan
+    - exit_register
+    - stage_handoffs
+    - evidence_ledger
+    - routing_log
+    workflow_stages:
+    - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    - S6
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: L5
+    source_refs: null
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        verified_scope: prior_range
+      full:
+        mode: full
+    language: zh-TW
+    remote_sha_checked: true
+  - id: solution-consulting
+    path: playbooks/solution-consulting.md
+    blob_sha: 37add526124af6162e54116b7899cc7623e9b887
+    category: playbooks
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: mastermind-agents
+      relation: governed_by
+    - id: mastermind-router
+      relation: governed_by
+    - id: evidence-policy
+      relation: governed_by
+    name: 解決方案顧問作業手冊
+    name_en: Solution Consulting Playbook
+    type: playbook
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs:
+    - entity_scope
+    - objective
+    - as_of
+    - opportunity_id
+    - known_claims
+    optional_inputs:
+    - stage_handoffs
+    - breakthrough_register
+    - opportunity_mapping_matrix
+    - validation_plan
+    - own_product_specs
+    - baseline
+    - resource_decision
+    - approval_refs
+    outputs:
+    - solution_architecture_matrix
+    - solution_options
+    - technical_gap_refs
+    - poc_plan
+    - financial_handoff
+    - commercial_plan
+    - decision_package
+    - delivery_plan
+    - realization_plan
+    - stage_handoff
+    - evidence_ledger
+    workflow_stages:
+    - S5
+    - S6
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: L5
+    source_refs: null
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        verified_scope: prior_range
+      full:
+        mode: full
+    language: zh-TW
+    remote_sha_checked: true
+  deliverables:
+  - id: customer-report
+    path: templates/customer-report.md
+    blob_sha: 660395130224a2be0b3c39d65ee8df33474d96f2
+    category: deliverables
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies: []
+    name: null
+    name_en: null
+    type: report-template
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs: null
+    optional_inputs: null
+    outputs: null
+    workflow_stages: null
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: L5
+    source_refs: null
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        verified_scope: prior_range
+      full:
+        mode: full
+      sections:
+        section_ids:
+        - R00
+        - R01
+        - R02
+        - R03
+        - R04
+        - R05
+        - R06
+        - R07
+        - R08
+        - R09
+        - R10
+        - R11
+        - R12
+        - R13
+        - R14
+        verification: prior_design_not_rechecked
+    language: zh-TW
+    display_name: customer-report
+    display_name_origin: index_supplement
+    remote_sha_checked: true
+  - id: solution-proposal-template
+    path: templates/solution-proposal.md
+    blob_sha: 3037bf005dd8aae1927ce80463032edb1be7cf45
+    category: deliverables
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies: []
+    name: null
+    name_en: null
+    type: template
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs: null
+    optional_inputs: null
+    outputs: null
+    workflow_stages: null
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: L5
+    source_refs: null
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        verified_scope: prior_range
+      full:
+        mode: full
+      sections:
+        section_ids:
+        - P00
+        - P01
+        - P02
+        - P03
+        - P04
+        - P05
+        - P06
+        - P07
+        - P08
+        - P09
+        - P10
+        - P11
+        - P12
+        - P13
+        - P14
+        - P15
+        - P16
+        verification: prior_design_not_rechecked
+    language: zh-TW
+    display_name: solution-proposal-template
+    display_name_origin: index_supplement
+    remote_sha_checked: true
+  validation:
+  - id: benchmark-case
+    path: tests/benchmark-case.md
+    blob_sha: 7ce4f66e388fde49a65d50f1262069affc4a3c90
+    category: validation
+    version: 0.1.0
+    status: draft
+    metadata_origin: front_matter
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies: []
+    name: null
+    name_en: null
+    type: null
+    domains: null
+    tags: null
+    use_cases: null
+    triggers: null
+    exclusions: null
+    required_inputs: null
+    optional_inputs: null
+    outputs: null
+    workflow_stages: null
+    complementary_models: null
+    conflicting_models: null
+    reviewed_at: null
+    maturity_target: null
+    source_refs: null
+    retrieval_locators:
+      metadata:
+        start_line: 1
+        end_line: 40
+        verified_scope: prior_range
+      full:
+        mode: full
+      sections:
+        section_ids: null
+        verification: prior_design_not_rechecked
+    synthetic: true
+    benchmark_id: BM-001
+    language: zh-TW
+    display_name: benchmark-case
+    display_name_origin: index_supplement
+    remote_sha_checked: true
+stage_routing:
+  S1:
+    primary: business-model-canvas
+    support:
+    - michael-porter
+  S2:
+    primary: technology-roadmapping
+    support:
+    - michael-porter
+  S3:
+    primary: theory-of-constraints
+    support:
+    - spin-selling
+  S4:
+    primary: key-account-management
+    support:
+    - meddpicc
+  S5:
+    primary: value-proposition-canvas
+    support:
+    - value-based-selling
+    - roi-tco
+  S6:
+    primary: barbara-minto
+    support:
+    - challenger-sale
+routing_projection:
+- id: business-model-canvas
+  workflow_stages: *id001
+  triggers: *id002
+  exclusions: *id003
+  required_inputs: *id004
+- id: michael-porter
+  workflow_stages: *id005
+  triggers: *id006
+  exclusions: *id007
+  required_inputs: *id008
+- id: technology-roadmapping
+  workflow_stages: *id009
+  triggers: *id010
+  exclusions: *id011
+  required_inputs: *id012
+- id: theory-of-constraints
+  workflow_stages: *id013
+  triggers: *id014
+  exclusions: *id015
+  required_inputs: *id016
+- id: spin-selling
+  workflow_stages: *id017
+  triggers: *id018
+  exclusions: *id019
+  required_inputs: *id020
+- id: meddpicc
+  workflow_stages: *id021
+  triggers: *id022
+  exclusions: *id023
+  required_inputs: *id024
+- id: key-account-management
+  workflow_stages: *id025
+  triggers: *id026
+  exclusions: *id027
+  required_inputs: *id028
+- id: value-proposition-canvas
+  workflow_stages: *id029
+  triggers: *id030
+  exclusions: *id031
+  required_inputs: *id032
+- id: value-based-selling
+  workflow_stages: *id033
+  triggers: *id034
+  exclusions: *id035
+  required_inputs: *id036
+- id: roi-tco
+  workflow_stages: *id037
+  triggers: *id038
+  exclusions: *id039
+  required_inputs: *id040
+- id: challenger-sale
+  workflow_stages: *id041
+  triggers: *id042
+  exclusions: *id043
+  required_inputs: *id044
+- id: barbara-minto
+  workflow_stages: *id045
+  triggers: *id046
+  exclusions: *id047
+  required_inputs: *id048
+routing_policy:
+  score_ranges:
+  - 3
+  - 2
+  - 2
+  - 2
+  - 1
+  threshold: 6
+  primary_max: 1
+  support_max: 2
+  hard_exclusion_first: true
+  single_task_allowed: true
+  red_team_high_risk: true
+retrieval_policy:
+  levels:
+    L0: routing_projection
+    L1: summary
+    L2: relevant_sections
+    L3: full
+  token_targets:
+    L0:
+    - 100
+    - 200
+    L1:
+    - 500
+    - 1000
+    L3:
+    - 4000
+    - 8000
+  stage_soft_limit: 3000
+  actual_tokens: null
+  cache_key_fields:
+  - repository
+  - path
+  - blob_sha
+  - locator_id
+  - access_scope
+  fallback: front_matter
+  no_truncation_of_required_evidence: true
+availability_policy:
+  missing: unavailable
+  draft: exploratory
+  stale_sha: revalidate
+  unsupported_schema: stop
+  planned_resolution: registry
+dependency_policy:
+  hard_relation: requires
+  complementary_recursive: false
+  feedback_requires_stop: true
+access_policy:
+  default: internal_default
+  external: explicit_authorization
+  deny_unknown: true
+  no_cross_scope_cache: true
+benchmark_summary:
+  benchmark_ref: benchmark-case
+  benchmark_id: BM-001
+  reference_assertions:
+    pass: 38
+    fail: 0
+    not_run: 6
+  agent_e2e: not_run
+  actual_token_comparison: not_run
+  full_schema_validation: not_run
+  semantic_confidentiality: not_run
+  independent_review: not_run
+  six_report_projections: not_run
+  stable_eligible: false
+quality_gates:
+  metadata_complete: false
+  stable_eligible: false
+  limitations:
+  - Remote front matter manually reviewed; independent machine equality not run.
+  - Core section heading starts verified; final section end unknown.
+  - Non-core locators not independently verified.
+  core_fields_populated: true
+  metadata_source_equality: not_run
