@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.1
+version: 0.2.2
 status: draft
 language: zh-TW
 repository:
@@ -11,16 +11,16 @@ snapshot:
   verified_at: '2026-12-23'
   indexed_files: 25
   knowledge_modules: 15
-  source: Batch 8.1-R Kotler v0.3.0 incremental update; other records inherited
+  source: Batch 8.1-R revised source gate and Kotler reference tests; other records inherited
   atomic_commit_verified: false
-  remote_sha_matches: 1
+  remote_sha_matches: 5
 registry:
   governance:
   - id: mastermind-agents
     path: AGENTS.md
-    blob_sha: 6b1e81511a2cca58ae0d2e1c625e01e42603f94e
+    blob_sha: 65a60c45ecf3c965995d652d7cc39739c0af43de
     category: governance
-    version: 0.1.0
+    version: 0.2.0
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -91,9 +91,9 @@ registry:
     remote_sha_checked: true
   - id: evidence-policy
     path: engine/evidence-policy.md
-    blob_sha: 4493e5c932ea202680f44eefdceef23006009758
+    blob_sha: cff8ccf5361d7996be2fb6b5c59a42be66a3af79
     category: governance
-    version: 0.1.0
+    version: 0.2.0
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -127,7 +127,7 @@ registry:
     remote_sha_checked: true
   - id: knowledge-template
     path: templates/knowledge-template.md
-    blob_sha: 1140a984b1a8e0d404ff33d604887ed3bdd29a47
+    blob_sha: 81211bfe453cee497cf2a1f94742b2ac4ea0db86
     category: governance
     version: null
     status: null
@@ -2945,7 +2945,7 @@ registry:
     name: "菲利普・科特勒"
     name_en: "Philip Kotler"
     type: "master"
-    version: "0.3.0"
+    version: 0.3.1
     status: "draft"
     language: "zh-TW"
     maturity_target: "L5"
@@ -2963,14 +2963,14 @@ registry:
     source_refs: ["SRC-1","SRC-2","SRC-3"]
     reviewed_at: null
     path: "knowledge/masters/philip-kotler.md"
-    blob_sha: "9b2b27e3d2a8a6bd9f661f14acd81057a2046516"
+    blob_sha: c6df46e0ad367f8d60ed8c255539d3a2c361200f
     category: "knowledge"
     metadata_origin: "front_matter"
     file_exists: true
     availability: "available"
     execution_eligibility: "exploratory"
     access_level: "internal_default"
-    benchmark_status: "not_individually_verified"
+    benchmark_status: "reference_rules_pass_agent_not_run"
     dependencies: []
     retrieval_locators: {"metadata":{"start_line":1,"end_line":23},"full":{"mode":"full"}}
     display_name: "菲利普・科特勒"
@@ -3375,7 +3375,7 @@ registry:
   validation:
   - id: benchmark-case
     path: tests/benchmark-case.md
-    blob_sha: 7ce4f66e388fde49a65d50f1262069affc4a3c90
+    blob_sha: b00b53c07f32a1726fc7385f2167af7e6ef0f4cf
     category: validation
     version: 0.1.0
     status: draft
