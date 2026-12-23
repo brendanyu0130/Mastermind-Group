@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.6
+version: 0.2.7
 status: draft
 language: zh-TW
 repository:
@@ -11,16 +11,16 @@ snapshot:
   verified_at: '2026-12-23'
   indexed_files: 25
   knowledge_modules: 15
-  source: Batch 8.5–8.6-R four theory modules deepened; four updated records remotely verified; other records inherited
+  source: Batch 8.7-R five methodology modules and governance updated; other records inherited
   atomic_commit_verified: false
-  remote_sha_matches: 4
+  remote_sha_matches: 6
 registry:
   governance:
   - id: mastermind-agents
     path: AGENTS.md
-    blob_sha: 65a60c45ecf3c965995d652d7cc39739c0af43de
+    blob_sha: "dcaea24cf2b6eb6959c7303d54faaa3d7b9ea8c5"
     category: governance
-    version: 0.2.0
+    version: "0.2.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -1061,9 +1061,9 @@ registry:
     metadata_verification: manual_review_not_independent_parse
   - id: spin-selling
     path: knowledge/methodologies/spin-selling.md
-    blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
+    blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
     category: knowledge
-    version: "0.1.0"
+    version: "0.2.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -1197,84 +1197,84 @@ registry:
         verification: remote_heading_observed
         start_line: 36
         heading: '## 1. 執行摘要'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
         end_line: 39
       mechanism:
         section_number: 3
         verification: remote_heading_observed
         start_line: 44
         heading: '## 3. 思維模型與因果機制'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 63
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 66
       input_contract:
         section_number: 4
         verification: remote_heading_observed
-        start_line: 64
+        start_line: 67
         heading: '## 4. 輸入契約'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 79
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 82
       decision_rules:
         section_number: 5
         verification: remote_heading_observed
-        start_line: 80
+        start_line: 83
         heading: '## 5. 分析 SOP 與決策規則'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 98
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 104
       b2b_application:
         section_number: 6
         verification: remote_heading_observed
-        start_line: 99
+        start_line: 105
         heading: '## 6. B2B 顧問式銷售應用'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 130
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 136
       output_contract:
         section_number: 7
         verification: remote_heading_observed
-        start_line: 131
+        start_line: 137
         heading: '## 7. 輸出契約'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 153
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 159
       collaboration:
         section_number: 8
         verification: remote_heading_observed
-        start_line: 154
+        start_line: 160
         heading: '## 8. 協作與衝突'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 165
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 171
       limitations:
         section_number: 9
         verification: remote_heading_observed
-        start_line: 166
+        start_line: 172
         heading: '## 9. 限制、紅旗與失效模式'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 175
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 181
       cases:
         section_number: 10
         verification: remote_heading_observed
-        start_line: 176
+        start_line: 182
         heading: '## 10. 案例與反例'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 184
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 197
       agent_instruction:
         section_number: 11
         verification: remote_heading_observed
-        start_line: 185
+        start_line: 198
         heading: '## 11. Agent 調用指令'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 187
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 200
       sources:
         section_number: 12
         verification: remote_heading_observed
-        start_line: 188
+        start_line: 201
         heading: '## 12. 來源與版本'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
-        end_line: 194
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
+        end_line: 207
       acceptance:
         section_number: 13
         verification: remote_heading_observed
-        start_line: 195
+        start_line: 208
         heading: '## 13. L5 驗收'
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
         end_line: null
       original_thought:
         section_number: 2
@@ -1282,15 +1282,15 @@ registry:
         start_line: 40
         end_line: 43
         verification: remote_heading_observed
-        blob_sha: "5f53aed28f7ca2952e392e59002810386286733a"
+        blob_sha: "ccc4abdc87e28017ce6c7fb6a801416acb9878ef"
     language: zh-TW
     remote_sha_checked: true
     metadata_verification: manual_review_not_independent_parse
   - id: meddpicc
     path: knowledge/methodologies/meddpicc.md
-    blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
+    blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
     category: knowledge
-    version: "0.1.0"
+    version: "0.2.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -1428,84 +1428,84 @@ registry:
         verification: remote_heading_observed
         start_line: 37
         heading: '## 1. 執行摘要'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
         end_line: 40
       mechanism:
         section_number: 3
         verification: remote_heading_observed
         start_line: 45
         heading: '## 3. 思維模型與因果機制'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 65
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 68
       input_contract:
         section_number: 4
         verification: remote_heading_observed
-        start_line: 66
+        start_line: 69
         heading: '## 4. 輸入契約'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 83
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 86
       decision_rules:
         section_number: 5
         verification: remote_heading_observed
-        start_line: 84
+        start_line: 87
         heading: '## 5. 分析 SOP 與決策規則'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 122
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 128
       b2b_application:
         section_number: 6
         verification: remote_heading_observed
-        start_line: 123
+        start_line: 129
         heading: '## 6. B2B 顧問式銷售應用'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 140
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 146
       output_contract:
         section_number: 7
         verification: remote_heading_observed
-        start_line: 141
+        start_line: 147
         heading: '## 7. 輸出契約'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 165
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 171
       collaboration:
         section_number: 8
         verification: remote_heading_observed
-        start_line: 166
+        start_line: 172
         heading: '## 8. 協作與衝突'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 178
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 184
       limitations:
         section_number: 9
         verification: remote_heading_observed
-        start_line: 179
+        start_line: 185
         heading: '## 9. 限制、紅旗與失效模式'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 190
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 196
       cases:
         section_number: 10
         verification: remote_heading_observed
-        start_line: 191
+        start_line: 197
         heading: '## 10. 案例與反例'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 199
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 212
       agent_instruction:
         section_number: 11
         verification: remote_heading_observed
-        start_line: 200
+        start_line: 213
         heading: '## 11. Agent 調用指令'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 202
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 215
       sources:
         section_number: 12
         verification: remote_heading_observed
-        start_line: 203
+        start_line: 216
         heading: '## 12. 來源與版本'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
-        end_line: 210
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
+        end_line: 223
       acceptance:
         section_number: 13
         verification: remote_heading_observed
-        start_line: 211
+        start_line: 224
         heading: '## 13. L5 驗收'
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
         end_line: null
       original_thought:
         section_number: 2
@@ -1513,15 +1513,15 @@ registry:
         start_line: 41
         end_line: 44
         verification: remote_heading_observed
-        blob_sha: "38a633e3b30c6335138c5a4af8b8eb5fb58f82cf"
+        blob_sha: "c3732fbfd52b1c60c608d10a301f9a69c24d50c9"
     language: zh-TW
     remote_sha_checked: true
     metadata_verification: manual_review_not_independent_parse
   - id: key-account-management
     path: knowledge/methodologies/key-account-management.md
-    blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
+    blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
     category: knowledge
-    version: "0.1.0"
+    version: "0.2.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -1664,84 +1664,84 @@ registry:
         verification: remote_heading_observed
         start_line: 37
         heading: '## 1. 執行摘要'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
         end_line: 40
       mechanism:
         section_number: 3
         verification: remote_heading_observed
         start_line: 45
         heading: '## 3. 思維模型與因果機制'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 58
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 61
       input_contract:
         section_number: 4
         verification: remote_heading_observed
-        start_line: 59
+        start_line: 62
         heading: '## 4. 輸入契約'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 74
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 77
       decision_rules:
         section_number: 5
         verification: remote_heading_observed
-        start_line: 75
+        start_line: 78
         heading: '## 5. 分析 SOP 與決策規則'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 115
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 121
       b2b_application:
         section_number: 6
         verification: remote_heading_observed
-        start_line: 116
+        start_line: 122
         heading: '## 6. B2B 顧問式銷售應用'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 139
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 145
       output_contract:
         section_number: 7
         verification: remote_heading_observed
-        start_line: 140
+        start_line: 146
         heading: '## 7. 輸出契約'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 164
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 170
       collaboration:
         section_number: 8
         verification: remote_heading_observed
-        start_line: 165
+        start_line: 171
         heading: '## 8. 協作與衝突'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 177
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 183
       limitations:
         section_number: 9
         verification: remote_heading_observed
-        start_line: 178
+        start_line: 184
         heading: '## 9. 限制、紅旗與失效模式'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 180
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 186
       cases:
         section_number: 10
         verification: remote_heading_observed
-        start_line: 181
+        start_line: 187
         heading: '## 10. 案例與反例'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 186
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 199
       agent_instruction:
         section_number: 11
         verification: remote_heading_observed
-        start_line: 187
+        start_line: 200
         heading: '## 11. Agent 調用指令'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 189
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 202
       sources:
         section_number: 12
         verification: remote_heading_observed
-        start_line: 190
+        start_line: 203
         heading: '## 12. 來源與版本'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
-        end_line: 199
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
+        end_line: 212
       acceptance:
         section_number: 13
         verification: remote_heading_observed
-        start_line: 200
+        start_line: 213
         heading: '## 13. L5 驗收'
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
         end_line: null
       original_thought:
         section_number: 2
@@ -1749,7 +1749,7 @@ registry:
         start_line: 41
         end_line: 44
         verification: remote_heading_observed
-        blob_sha: "4a9d57c2642d9d81819a8e619cb0a64f5583fbee"
+        blob_sha: "556e376032242aaa04e968a2d2c6ebbbdaa8c486"
     language: zh-TW
     remote_sha_checked: true
     metadata_verification: manual_review_not_independent_parse
@@ -1989,9 +1989,9 @@ registry:
     metadata_verification: manual_review_not_independent_parse
   - id: value-based-selling
     path: knowledge/methodologies/value-based-selling.md
-    blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
+    blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
     category: knowledge
-    version: "0.1.0"
+    version: "0.2.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -2137,84 +2137,84 @@ registry:
         verification: remote_heading_observed
         start_line: 37
         heading: '## 1. 執行摘要'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
         end_line: 39
       mechanism:
         section_number: 3
         verification: remote_heading_observed
         start_line: 43
         heading: '## 3. 思維模型與因果機制'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 54
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 57
       input_contract:
         section_number: 4
         verification: remote_heading_observed
-        start_line: 55
+        start_line: 58
         heading: '## 4. 輸入契約'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 69
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 72
       decision_rules:
         section_number: 5
         verification: remote_heading_observed
-        start_line: 70
+        start_line: 73
         heading: '## 5. 分析 SOP 與決策規則'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 92
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 98
       b2b_application:
         section_number: 6
         verification: remote_heading_observed
-        start_line: 93
+        start_line: 99
         heading: '## 6. B2B 顧問式銷售應用'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 107
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 113
       output_contract:
         section_number: 7
         verification: remote_heading_observed
-        start_line: 108
+        start_line: 114
         heading: '## 7. 輸出契約'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 133
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 139
       collaboration:
         section_number: 8
         verification: remote_heading_observed
-        start_line: 134
+        start_line: 140
         heading: '## 8. 協作與衝突'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 148
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 154
       limitations:
         section_number: 9
         verification: remote_heading_observed
-        start_line: 149
+        start_line: 155
         heading: '## 9. 限制、紅旗與失效模式'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 151
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 157
       cases:
         section_number: 10
         verification: remote_heading_observed
-        start_line: 152
+        start_line: 158
         heading: '## 10. 案例與反例'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 155
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 168
       agent_instruction:
         section_number: 11
         verification: remote_heading_observed
-        start_line: 156
+        start_line: 169
         heading: '## 11. Agent 調用指令'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 158
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 171
       sources:
         section_number: 12
         verification: remote_heading_observed
-        start_line: 159
+        start_line: 172
         heading: '## 12. 來源與版本'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
-        end_line: 166
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
+        end_line: 179
       acceptance:
         section_number: 13
         verification: remote_heading_observed
-        start_line: 167
+        start_line: 180
         heading: '## 13. L5 驗收'
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
         end_line: null
       original_thought:
         section_number: 2
@@ -2222,7 +2222,7 @@ registry:
         start_line: 40
         end_line: 42
         verification: remote_heading_observed
-        blob_sha: "49b4fe720703fe6c643a03d56485ced765b045f0"
+        blob_sha: "6990645e2b119bab91cc88bade1f6b1bce0b627d"
     language: zh-TW
     remote_sha_checked: true
     metadata_verification: manual_review_not_independent_parse
@@ -2472,9 +2472,9 @@ registry:
     metadata_verification: manual_review_not_independent_parse
   - id: challenger-sale
     path: knowledge/methodologies/challenger-sale.md
-    blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
+    blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
     category: knowledge
-    version: "0.1.0"
+    version: "0.2.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -2615,84 +2615,84 @@ registry:
         verification: remote_heading_observed
         start_line: 37
         heading: '## 1. 執行摘要'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
         end_line: 39
       mechanism:
         section_number: 3
         verification: remote_heading_observed
         start_line: 43
         heading: '## 3. 思維模型與因果機制'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 70
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 73
       input_contract:
         section_number: 4
         verification: remote_heading_observed
-        start_line: 71
+        start_line: 74
         heading: '## 4. 輸入契約'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 83
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 86
       decision_rules:
         section_number: 5
         verification: remote_heading_observed
-        start_line: 84
+        start_line: 87
         heading: '## 5. 分析 SOP 與決策規則'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 104
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 110
       b2b_application:
         section_number: 6
         verification: remote_heading_observed
-        start_line: 105
+        start_line: 111
         heading: '## 6. B2B 顧問式銷售應用'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 119
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 125
       output_contract:
         section_number: 7
         verification: remote_heading_observed
-        start_line: 120
+        start_line: 126
         heading: '## 7. 輸出契約'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 143
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 149
       collaboration:
         section_number: 8
         verification: remote_heading_observed
-        start_line: 144
+        start_line: 150
         heading: '## 8. 協作與衝突'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 159
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 165
       limitations:
         section_number: 9
         verification: remote_heading_observed
-        start_line: 160
+        start_line: 166
         heading: '## 9. 限制、紅旗與失效模式'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 162
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 168
       cases:
         section_number: 10
         verification: remote_heading_observed
-        start_line: 163
+        start_line: 169
         heading: '## 10. 案例與反例'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 167
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 180
       agent_instruction:
         section_number: 11
         verification: remote_heading_observed
-        start_line: 168
+        start_line: 181
         heading: '## 11. Agent 調用指令'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 170
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 183
       sources:
         section_number: 12
         verification: remote_heading_observed
-        start_line: 171
+        start_line: 184
         heading: '## 12. 來源與版本'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
-        end_line: 176
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
+        end_line: 189
       acceptance:
         section_number: 13
         verification: remote_heading_observed
-        start_line: 177
+        start_line: 190
         heading: '## 13. L5 驗收'
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
         end_line: null
       original_thought:
         section_number: 2
@@ -2700,7 +2700,7 @@ registry:
         start_line: 40
         end_line: 42
         verification: remote_heading_observed
-        blob_sha: "62168ee6eab9c185e3ebbb8fa539ace83733e8b4"
+        blob_sha: "9f00a7a5d8a60ba85121ce05fd18f9c98176404a"
     language: zh-TW
     remote_sha_checked: true
     metadata_verification: manual_review_not_independent_parse
