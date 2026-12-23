@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.2.9
+version: 0.3.0
 status: draft
 language: zh-TW
 repository:
@@ -9,18 +9,66 @@ repository:
   branch: main
 snapshot:
   verified_at: '2026-12-23'
-  indexed_files: 28
+  indexed_files: 33
   knowledge_modules: 16
-  source: WelBloom corporate context and launcher integration; other records inherited
-  atomic_commit_verified: true
-  remote_sha_matches: 7
+  source: Runtime/development separation; inherited records not revalidated
+  atomic_commit_verified: false
+  remote_sha_matches: 0
 registry:
   governance:
+  - id: welbloom-knowledge-roadmap
+    path: knowledge/corporate/welbloom/roadmap.md
+    blob_sha: "78f94f074e2b581fc7456726b2ce6ec0b74302c2"
+    category: governance
+    status: draft
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    remote_sha_checked: false
+    retrieval_locators:
+      full:
+        mode: full
+  - id: team-readme
+    path: team/README.md
+    blob_sha: "7962eaccfe259db6001d922e73fe74e79aaede64"
+    category: governance
+    status: draft
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    remote_sha_checked: false
+    retrieval_locators:
+      full:
+        mode: full
+  - id: mastermind-runtime-policy
+    path: team/runtime-policy.md
+    blob_sha: "2b23a2835394cc91997c51c807b9e5491e348b07"
+    category: governance
+    status: draft
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    remote_sha_checked: false
+    retrieval_locators:
+      full:
+        mode: full
+  - id: team-bootstrap
+    path: team/bootstrap.md
+    blob_sha: "7544cb9e11efdc00c194346d984cbe1514a2137f"
+    category: governance
+    status: draft
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    remote_sha_checked: false
+    retrieval_locators:
+      full:
+        mode: full
   - id: mastermind-launcher
     path: engine/launcher.md
-    blob_sha: "a6dbde736aed54c6a81c5437edaba26d047f5f71"
+    blob_sha: "fe4c03f5f3fe5365a5e0b221d9024388d9e1834e"
     category: governance
-    version: "0.2.0"
+    version: "0.3.0"
     status: draft
     file_exists: true
     availability: available
@@ -31,12 +79,12 @@ registry:
     retrieval_locators:
       full:
         mode: full
-    remote_sha_checked: true
+    remote_sha_checked: false
   - id: mastermind-agents
     path: AGENTS.md
-    blob_sha: "64a91a891444d2f3cb0971ae85293450a3638b7f"
+    blob_sha: "a2526cdacfba316200f1d302312e916f9e89781b"
     category: governance
-    version: "0.3.0"
+    version: "0.4.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -68,7 +116,7 @@ registry:
     language: zh-TW
     display_name: mastermind-agents
     display_name_origin: index_supplement
-    remote_sha_checked: true
+    remote_sha_checked: false
   - id: mastermind-router
     path: engine/router.md
     blob_sha: "ced1045381cb016012cd659e81dabc31d5ab7669"
@@ -3409,6 +3457,18 @@ registry:
     display_name_origin: index_supplement
     remote_sha_checked: true
   validation:
+  - id: runtime-acceptance
+    path: tests/runtime-acceptance.md
+    blob_sha: "9a5fe0dab3c0eeb5dde0364e2f08969146c0a411"
+    category: validation
+    status: draft
+    file_exists: true
+    availability: available
+    execution_eligibility: support_only
+    remote_sha_checked: false
+    retrieval_locators:
+      full:
+        mode: full
   - id: welbloom-launcher-tests
     path: tests/welbloom-launcher.md
     blob_sha: "dee7cce7acefd9a8cb52b6eb302002ba228fa09e"

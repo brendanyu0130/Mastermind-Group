@@ -1,6 +1,6 @@
 ---
 id: mastermind-agents
-version: 0.3.0
+version: 0.4.0
 status: draft
 language: zh-TW
 ---
@@ -49,3 +49,6 @@ language: zh-TW
 
 ## 預設企業主體與客戶名稱啟動
 新客戶名稱或網址單獨輸入時依 launcher 顯示預填工作台；明確直接執行則跳過。商業分析預設我方為逢興生物科技，先讀 `knowledge/corporate/welbloom/profile.md`，使用者明示其他企業時覆蓋。不可將公開能力視為已確認產能、價格、法規或交期。無法讀取模組須明示，不假稱已載入。一般問答及建置任務不強制客戶表單。
+
+## 開發端／公開使用端
+依 `team/runtime-policy.md` 區分角色。公開使用端依 `team/bootstrap.md` 啟動，只讀正式知識，不執行GitHub寫入或開發任務；首次連結驗收後等待客戶名稱。建制端負責所有開發與進度維護。角色不明時不得寫入，先確認是否為建制端。企業內部知識升級依 `knowledge/corporate/welbloom/roadmap.md`，敏感資料不入中央庫。

@@ -1,6 +1,6 @@
 ---
 id: mastermind-launcher
-version: 0.2.0
+version: 0.3.0
 status: draft
 language: zh-TW
 ---
@@ -31,3 +31,5 @@ language: zh-TW
 在專案指令加入：當我輸入客戶名稱、網址或「啟動／開啟大師智囊團」時，先透過 GitHub 讀取 brendanyu0130/Mastermind-Group main 的 engine/launcher.md，依其規範顯示工作台，提交後依 AGENTS.md 執行。無法讀取時明示限制。
 
 提交時帶入 own_entity、customer、stage、mode、depth、objective、constraints；預設完整客戶分析與開發策略、standard、auto。明確要求直接執行則略過表單。full涵蓋S1–S6但不取消模型選擇門檻；focused僅必要階段。
+## 公開使用端入口
+本儲存庫網址或「連結智囊團」優先識別為初始化，依 team/runtime-policy.md 驗收，不當作客戶。公開使用端開發要求引導回建制專案，不執行寫入；其餘依客戶啟動規則。
