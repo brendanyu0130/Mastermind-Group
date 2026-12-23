@@ -140,3 +140,7 @@ Customer Report R00–R14：身份、摘要、背景、商業模式、客戶Road
 |SYSTEM / independent_review|L3|`"verified"`|`null`|not_run|
 
 實際結果：{"pass": 38, "fail": 0, "blocked": 0, "not_run": 6}。Fixture SHA-256: `d2fef09cbf7f6a4b96dfc6427e3ddc196be7f279b585cf40862736dc8af9ddf5`。
+
+
+## Batch 8.1-R 來源門檻補充
+原著全文非強制；核心思想依 evidence-policy 分級與交叉驗證，書目不能替代主張證據。Kotler K01–K11 見 knowledge/masters/philip-kotler.md 第10節。規格向量、參考規則測試與獨立 Agent 端到端測試須分開記錄，不互相替代。
