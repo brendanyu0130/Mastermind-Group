@@ -3,7 +3,7 @@ id: "philip-kotler"
 name: "菲利普・科特勒"
 name_en: "Philip Kotler"
 type: "master"
-version: "0.3.0"
+version: "0.3.1"
 status: "draft"
 language: "zh-TW"
 maturity_target: "L5"
@@ -163,11 +163,30 @@ v0.3.0：擴充機制、契約、子路徑及測試向量；維持draft。
 ## 13. L5 驗收
 - [x] 原始思想與專案延伸區分
 - [x] 輸入輸出、SOP、正反案例及協作規則已撰寫
-- [ ] 原文核對及獨立案例測試
+- [ ] 核心思想來源交叉驗證及獨立案例測試（全文非強制）
 - [ ] Router / Index 整合驗收
 - [ ] 獨立審查；不得標 stable
 
 - [x] 官方書目與章節架構核對
 - [x] 新增11項可重現驗收向量
-- [ ] 全文主張逐項核對、獨立執行測試及整合驗收；仍非完整L5。
+- [ ] 核心思想交叉驗證、獨立執行測試及整合驗收；全文非強制，仍非完整L5。
 
+
+### 2026-12-23 參考規則測試紀錄
+以獨立於Markdown敘述的簡化JS參考函式執行K01–K11；非Agent端到端測試，僅驗證分支與算術，不能證明語意推理或完整契約。K06向量假定合規、能力及證據均通過。
+
+| ID | 實際 | 預期 | 結果 |
+|---|---|---|---|
+| K01 | "blocked" | "blocked" | pass |
+| K02 | "excluded" | "excluded" | pass |
+| K03 | "conditional" | "conditional" | pass |
+| K04 | "withdraw" | "withdraw" | pass |
+| K05 | "hypothesis" | "hypothesis" | pass |
+| K06 | "candidate" | "candidate" | pass |
+| K07 | "hold" | "hold" | pass |
+| K08 | 20 | 20 | pass |
+| K09 | null | null | pass |
+| K10 | 0.8 | 0.8 | pass |
+| K11 | "hold" | "hold" | pass |
+
+v0.3.1：依新版來源門檻更新驗收；保留draft。
