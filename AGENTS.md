@@ -1,6 +1,6 @@
 ---
 id: mastermind-agents
-version: 0.1.0
+version: 0.2.0
 status: draft
 language: zh-TW
 ---
@@ -39,3 +39,6 @@ language: zh-TW
 
 ## 版本與品質
 採英文 kebab-case、UTF-8、繁體中文、SemVer。draft → reviewed → stable；stable 必須有來源核對、正反案例、輸入輸出檢查與實戰或基準測試紀錄。不得自行宣稱測試已通過。修改規則時同步更新相依模組與索引；不覆寫客戶資料或既有版本。GitHub 為正式知識版本來源，但未提交的本地檔案不是正式版本。
+
+## L5 來源驗收修訂（2026-12-23）
+取消原著全文逐項查核的強制要求。依 evidence-policy 對核心思想進行可信來源交叉驗證，記錄實際查核範圍、來源與未確認主張；未取得全文不單獨阻塞 stable。其餘測試、契約、獨立審查及整合驗收不變。
