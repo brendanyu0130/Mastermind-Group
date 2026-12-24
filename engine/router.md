@@ -1,6 +1,6 @@
 ---
 id: mastermind-router
-version: 0.3.0
+version: 0.4.0
 status: draft
 ---
 # 理論調度與漸進檢索
@@ -46,4 +46,4 @@ status: draft
 以上皆為候選，遵循硬性排除、評分與每階段模型數量限制；draft 僅供探索。索引尚未同步時，以實際 metadata 核對版本及契約，記錄 index drift，不假稱整合完成。
 
 ## 企業背景依賴
-商業分析預設 own_entity=welbloom，於S1前讀取 welbloom-corporate（knowledge/corporate/welbloom/profile.md），不占模型名額；明示其他我方則覆蓋。將能力ID、證據、差距與驗證責任交接至S2–S6。缺失模組或內部規格時降級，不做確定性承諾。
+商業分析在S1前解析 own_entity：welbloom（預設）讀 knowledge/corporate/welbloom/profile.md；welpet 讀 knowledge/corporate/welpet/profile.md；dual 僅明示時分別讀兩檔，分開能力、證據、成本及合規，最後評估協同；other 使用明示企業背景，不套用既有模組。客戶欄不得作為我方切換依據。後續追問沿用已確認身分。企業背景不占模型名額。將 own_entity、能力ID、證據、差距及驗證責任交接S2–S6。缺失模組或內部規格時降級，不以另一企業替代；不得做確定性承諾。
