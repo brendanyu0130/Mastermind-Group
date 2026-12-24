@@ -1,6 +1,6 @@
 schema_version: 1.0.0
 id: module-index
-version: 0.3.0
+version: 0.4.0
 status: draft
 language: zh-TW
 repository:
@@ -8,12 +8,12 @@ repository:
   name: Mastermind-Group
   branch: main
 snapshot:
-  verified_at: '2026-12-23'
-  indexed_files: 33
-  knowledge_modules: 16
-  source: Runtime/development separation; inherited records not revalidated
+  verified_at: '2026-12-24'
+  indexed_files: 34
+  knowledge_modules: 17
+  source: Dual-company context; changed indexed files re-read, inherited records not revalidated
   atomic_commit_verified: false
-  remote_sha_matches: 0
+  remote_sha_matches: 7
 registry:
   governance:
   - id: welbloom-knowledge-roadmap
@@ -42,33 +42,33 @@ registry:
         mode: full
   - id: mastermind-runtime-policy
     path: team/runtime-policy.md
-    blob_sha: "2b23a2835394cc91997c51c807b9e5491e348b07"
+    blob_sha: "dbb15ed9b44d5471831d19c98b31e2942e3e5b2b"
     category: governance
     status: draft
     file_exists: true
     availability: available
     execution_eligibility: support_only
-    remote_sha_checked: false
+    remote_sha_checked: true
     retrieval_locators:
       full:
         mode: full
   - id: team-bootstrap
     path: team/bootstrap.md
-    blob_sha: "7544cb9e11efdc00c194346d984cbe1514a2137f"
+    blob_sha: "ff49a4acbaff8f0111c599a2cf411e030a318eb6"
     category: governance
     status: draft
     file_exists: true
     availability: available
     execution_eligibility: support_only
-    remote_sha_checked: false
+    remote_sha_checked: true
     retrieval_locators:
       full:
         mode: full
   - id: mastermind-launcher
     path: engine/launcher.md
-    blob_sha: "fe4c03f5f3fe5365a5e0b221d9024388d9e1834e"
+    blob_sha: "6b8cf299a4356c1e6fc7d8d8082b0cea350340be"
     category: governance
-    version: "0.3.0"
+    version: "0.4.0"
     status: draft
     file_exists: true
     availability: available
@@ -76,15 +76,17 @@ registry:
     dependencies:
     - id: welbloom-corporate
       relation: default_context
+    - id: welpet-corporate
+      relation: selectable_context
     retrieval_locators:
       full:
         mode: full
-    remote_sha_checked: false
+    remote_sha_checked: true
   - id: mastermind-agents
     path: AGENTS.md
-    blob_sha: "a2526cdacfba316200f1d302312e916f9e89781b"
+    blob_sha: "ceec52ee2b3c6a73d8796f26ca39dd9aff5b8e93"
     category: governance
-    version: "0.4.0"
+    version: "0.5.0"
     status: draft
     metadata_origin: front_matter
     file_exists: true
@@ -116,10 +118,10 @@ registry:
     language: zh-TW
     display_name: mastermind-agents
     display_name_origin: index_supplement
-    remote_sha_checked: false
+    remote_sha_checked: true
   - id: mastermind-router
     path: engine/router.md
-    blob_sha: "ced1045381cb016012cd659e81dabc31d5ab7669"
+    blob_sha: "fdd8a0ab102d8c673e25c8c3872a82a09c01ada3"
     category: governance
     version: 0.2.0
     status: draft
@@ -226,6 +228,26 @@ registry:
     display_name_origin: index_supplement
     remote_sha_checked: true
   knowledge:
+  - id: welpet-corporate
+    path: knowledge/corporate/welpet/profile.md
+    blob_sha: "6abdc27110286d6231070284177f8e66345f1bbd"
+    category: knowledge
+    version: "0.1.0"
+    status: draft
+    type: corporate_context
+    name: 逢源企業知識
+    file_exists: true
+    availability: available
+    execution_eligibility: exploratory
+    access_level: internal_default
+    benchmark_status: not_individually_verified
+    dependencies:
+    - id: evidence-policy
+      relation: governed_by
+    retrieval_locators:
+      full:
+        mode: full
+    remote_sha_checked: true
   - id: welbloom-corporate
     path: knowledge/corporate/welbloom/profile.md
     blob_sha: "a61e41a7d49b23e19d5b0c3e07aa3486bb95f3a0"
@@ -3459,13 +3481,13 @@ registry:
   validation:
   - id: runtime-acceptance
     path: tests/runtime-acceptance.md
-    blob_sha: "9a5fe0dab3c0eeb5dde0364e2f08969146c0a411"
+    blob_sha: "906f5bd2e23af3aa34e7d46d5253c626a5a003dd"
     category: validation
     status: draft
     file_exists: true
     availability: available
     execution_eligibility: support_only
-    remote_sha_checked: false
+    remote_sha_checked: true
     retrieval_locators:
       full:
         mode: full
